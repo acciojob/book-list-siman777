@@ -1,1 +1,41 @@
-/*  your css code here. If applicable */
+body{
+	margin:0px;
+	padding:0;
+	height:100vh;
+}
+
+.container{
+	display:flex;
+	flex-direction: column;
+	justify-content:center;
+	align-content:center;
+	text-align:center;
+}
+
+.form{
+	display:flex;
+	text-align:left;
+	flex-direction:column;
+	justify-content:center;
+	align-items:center;
+}
+
+.input{
+	width:100%;
+}
+
+button{
+	background-color:blue;
+	margin:4px;
+	color:white;
+}
+
+table{
+	background-color:grey;
+	color:white;
+	border:1px solid black;
+}
+
+thead{
+	background-color:red;
+}
