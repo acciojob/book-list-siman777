@@ -1,4 +1,4 @@
-const btn = document.querySelector("#btn");
+const btn = document.querySelector("#submit");
 const tbody = document.querySelector("#book-list");
 
 
@@ -17,8 +17,17 @@ btn.addEventListener("click",(event)=>{
 	a.textContent=author;	
 	const i=document.createElement("td");
 	i.textContent=isbn;
+const deleteCell = document.createElement("td");
+deleteCell.innerHTML = '<button type="button" class="delbtn" style="background-color: red" aria-label="Delete book">x</button>';
 
-	row.append(t,a,i);
+const deleteBtn = deleteCell.querySelector(".delbtn");
+
+deleteBtn.addEventListener("click", () => {
+  row.remove();
+});
+
+
+	row.append(t,a,i,deleteBtn);
 	tbody.appendChild(row);
 
 })
